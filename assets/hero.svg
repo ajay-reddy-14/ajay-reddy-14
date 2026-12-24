@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-label="Gali Ajay Vardhan Reddy — AI, ML and software development">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081827"/><stop offset=".62" stop-color="#0b2638"/><stop offset="1" stop-color="#102134"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".20"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ad6eb" stroke-opacity=".07"/></pattern>
+    <clipPath id="clip"><rect width="960" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="280" fill="url(#bg)"/>
+    <rect width="960" height="280" fill="url(#grid)"/>
+    <circle cx="810" cy="130" r="215" fill="url(#glow)"/>
+    <path d="M0 252H960" stroke="#55e5d5" stroke-opacity=".20"/>
+    <path d="M0 251H570" stroke="url(#accent)" stroke-width="2" stroke-opacity=".9"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <circle cx="53" cy="54" r="5" fill="#5eead4"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+      <text x="70" y="59" font-size="15" fill="#8fe3df" letter-spacing="2.7" font-weight="bold">HELLO, WORLD.</text>
+      <text x="49" y="112" font-size="45" font-weight="bold" fill="#f0f8ff" letter-spacing="-1.2">Gali Ajay</text>
+      <text x="49" y="162" font-size="45" font-weight="bold" fill="#f0f8ff" letter-spacing="-1.2">Vardhan Reddy</text>
+      <text x="52" y="196" font-size="17.5" fill="#9cd9ef" font-weight="bold">AI / ML  ·  Generative AI  ·  Software Engineering</text>
+      <text x="52" y="224" font-size="15" fill="#b3c4d2">Building, experimenting and learning in public.</text>
+    </g>
+    <g fill="none" stroke="#52cfe6" stroke-opacity=".3">
+      <circle cx="802" cy="132" r="98" stroke-dasharray="4 8"/>
+      <circle cx="802" cy="132" r="82"/>
+      <ellipse cx="802" cy="132" rx="115" ry="43" transform="rotate(-31 802 132)"/>
+      <ellipse cx="802" cy="132" rx="115" ry="43" transform="rotate(31 802 132)"/>
+      <path d="M742 76L862 76 897 132 862 188 742 188 707 132Z M742 76L802 132 862 76M707 132H897M742 188L802 132 862 188" stroke-opacity=".44"/>
+    </g>
+    <g fill="#6ceada"><circle cx="742" cy="76" r="4"/><circle cx="862" cy="76" r="4"/><circle cx="707" cy="132" r="4"/><circle cx="897" cy="132" r="4"/><circle cx="742" cy="188" r="4"/><circle cx="862" cy="188" r="4"/></g>
+    <g transform="rotate(0 802 132)">
+      <animateTransform attributeName="transform" type="rotate" from="0 802 132" to="360 802 132" dur="18s" repeatCount="indefinite"/>
+      <circle cx="900" cy="132" r="8" fill="#38bdf8" opacity=".18"/><circle cx="900" cy="132" r="4" fill="#5eead4"/>
+      <circle cx="704" cy="132" r="3" fill="#38bdf8"/>
+    </g>
+    <circle cx="802" cy="132" r="32" fill="#0b2638" stroke="#5eead4" stroke-width="1.5"/>
+    <circle cx="802" cy="132" r="39" stroke="#5eead4" fill="none" opacity=".28"><animate attributeName="r" values="35;47;35" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;.05;.5" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M789 119L776 132 789 145M815 119L828 132 815 145M808 118L797 146" stroke="#d4f9fb" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="279" rx="17.5" stroke="#60bed8" stroke-opacity=".40" fill="none"/>
+</svg>
